@@ -89,6 +89,7 @@ Every run also saves the digest as a Markdown file under `digests/YYYY/MM/`, and
 
 ## 📚 Digest Archive
 
+- [2026-12-05-morning](digests/2026/12/2026-12-05-morning.md)
 - [2026-12-05-evening](digests/2026/12/2026-12-05-evening.md)
 - [2026-12-04-morning](digests/2026/12/2026-12-04-morning.md)
 - [2026-12-03-evening](digests/2026/12/2026-12-03-evening.md)
@@ -148,6 +149,5 @@ Every run also saves the digest as a Markdown file under `digests/YYYY/MM/`, and
 - [2026-11-03-evening](digests/2026/11/2026-11-03-evening.md)
 - [2026-11-02-morning](digests/2026/11/2026-11-02-morning.md)
 - [2026-11-01-morning](digests/2026/11/2026-11-01-morning.md)
-- [2026-11-01-evening](digests/2026/11/2026-11-01-evening.md)
 
 <!-- DIGEST_INDEX_END -->
